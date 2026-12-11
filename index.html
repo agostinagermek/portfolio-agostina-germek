@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agostina Farias Germek — Portfolio</title>
+<style>
+/* VOICE: personal portfolio of a design student — confident, airy, a bit playful.
+   IDEA: an archive folder of her printed work: tabs, paper, labels.
+   PICTURE: "Portfolio" in calligraphy inside a live selection box; her real mockups and reels in motion.
+   COLOUR and TYPE: sky #95B1EE, cream #FFFDF5, lime #E7F1A8, navy #364C84. Aston Script + Inter.
+   LAYOUT: full-bleed bands, index → seven projects → about → contact. */
+@font-face{font-family:Inter;src:url(fonts/Inter-Regular.ttf) format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-Medium.ttf) format("truetype");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-SemiBold.ttf) format("truetype");font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-Bold.ttf) format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-Italic.ttf) format("truetype");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/Inter-BoldItalic.ttf) format("truetype");font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:Aston;src:url(fonts/AstonScript.ttf) format("truetype");font-display:swap}
+:root{color-scheme:light;--sky:#95B1EE;--cream:#FFFDF5;--lime:#E7F1A8;--navy:#364C84;--ink:#24345E;--paper:#FFFDF5;--pink:#E7F1A8;--night:#364C84;--mu:rgba(54,76,132,.72);--line:rgba(54,76,132,.35)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;width:100%;height:auto}
+a{color:inherit}
+.script{font-family:Aston,"Snell Roundhand",cursive;font-weight:400;line-height:1}
+.blue{background:var(--sky);color:var(--navy);position:relative;isolation:isolate}
+.blue::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(54,76,132,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(54,76,132,.07) 1px,transparent 1px);background-size:56px 56px}
+.blue::after{content:"";position:absolute;inset:0;z-index:-1;opacity:.22;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+.glow{text-shadow:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+<style>
+.sheet{position:relative;overflow:visible!important}
+.stab{position:absolute;top:0;left:0;transform:translateY(-100%);background:var(--sb);color:var(--st,var(--navy));font:400 clamp(15px,1.3vw,19px)/1 Aston,cursive;padding:10px 40px 6px 20px;border-radius:0 16px 0 0;clip-path:polygon(0 0,84% 0,100% 100%,0 100%);white-space:nowrap;z-index:5;pointer-events:none}
+.stab.r{left:auto;right:0;border-radius:16px 0 0 0;clip-path:polygon(16% 0,100% 0,100% 100%,0 100%);padding:10px 20px 6px 40px}
+.sheet.dk{color:var(--cream)}
+.sheet.dk::before{background-image:linear-gradient(rgba(255,253,245,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(255,253,245,.08) 1px,transparent 1px)!important}
+.sheet.dk::after{mix-blend-mode:screen!important;opacity:.12!important}.sheet.dk .name{color:rgba(255,253,245,.75)}.sheet.dk .btn{border-color:var(--cream)}.sheet.dk .btn:hover{background:var(--cream);color:var(--navy)}
+.sheet+.sheet,.work+.sheet,section+.sheet{margin-top:0}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:flex-end;align-items:center;gap:16px;padding:14px max(5vw,18px);color:var(--navy);background:rgba(255,253,245,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:15px}
+@media(max-width:600px){nav{justify-content:center}}
+nav div{display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{height:100svh;min-height:600px;display:grid;place-items:center;padding:72px max(4vw,14px) 14px;background:var(--cream);overflow:hidden;position:relative}
+.paper::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;opacity:.35;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .2 0 0 0 0 .25 0 0 0 0 .35 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23p)'/%3E%3C/svg%3E")}
+.hx{--tb:clamp(36px,5.4vh,46px);--st:clamp(34px,6.2vh,56px);position:relative;width:min(940px,82vw);height:min(calc(100svh - 92px),780px)}
+.ly{position:absolute;left:var(--l,0);right:var(--r,0);bottom:0;top:calc(var(--tb) + var(--k) * var(--st));background:var(--c);color:var(--t,var(--navy));border-radius:0 16px 6px 6px;box-shadow:0 -8px 18px -10px rgba(30,40,70,.35);animation:rise .9s backwards cubic-bezier(.2,.7,.2,1);animation-delay:calc(var(--k) * .09s);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.ly:not(.fr):hover,.ly.fr:has(.tb:hover){transform:translateY(-14px)}
+@keyframes rise{from{opacity:0;transform:translateY(50px)}}
+.ly .tb{position:absolute;bottom:100%;left:var(--x);height:var(--tb);min-width:clamp(120px,15vw,190px);padding:0 34px;display:grid;place-items:center;background:var(--c);color:inherit;text-decoration:none;font:500 clamp(12px,1.15vw,15px) Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;border-radius:16px 16px 0 0;clip-path:polygon(9% 0,91% 0,100% 100%,0 100%);margin-bottom:-3px;padding-bottom:3px;white-space:nowrap;}
+.ly.fr{box-shadow:0 -8px 18px -10px rgba(30,40,70,.35),0 34px 60px -34px rgba(30,40,70,.5)}
+.fc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8% 8% 3%}
+.fc .kick{margin:clamp(72px,13vh,130px) 0 0;font:500 clamp(12px,1.25vw,16px) Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;animation:up .8s 3.2s both cubic-bezier(.2,.7,.2,1)}
+.fc .pw{position:relative;display:inline-block;margin-top:.2em}
+.fc .pf{margin:0;font:400 clamp(80px,min(10.5vw,19vh),170px)/1.1 Aston,cursive;color:var(--navy);padding:.4em .45em;margin:-.4em -.45em;-webkit-mask-image:linear-gradient(90deg,#000 44%,transparent 56%);mask-image:linear-gradient(90deg,#000 44%,transparent 56%);-webkit-mask-size:260% 100%;mask-size:260% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;animation:write 2s .8s both cubic-bezier(.5,.05,.3,1)}
+@keyframes write{from{-webkit-mask-position:100% 0;mask-position:100% 0}to{-webkit-mask-position:0 0;mask-position:0 0}}
+.fc .yr{position:absolute;right:2%;bottom:-6%;margin:0;font:500 clamp(16px,1.8vw,24px) Inter,sans-serif;letter-spacing:-.02em;animation:up .7s 2.55s both cubic-bezier(.2,.7,.2,1)}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.fc .sub{position:absolute;left:0;right:0;bottom:8%;margin:0;font-size:clamp(13px,1.2vw,16px);opacity:.85;animation:fade .8s 1.2s both}
+.tag{position:absolute;left:-9%;top:-10%;z-index:2;background:#E7F1A8;color:var(--navy);font:400 clamp(22px,2.2vw,32px)/1 Aston,cursive;padding:.32em .5em .22em;border-radius:0;transform:rotate(-7deg);box-shadow:0 8px 16px -8px rgba(30,40,70,.45);animation:stamp .7s 2.8s both cubic-bezier(.3,1.4,.5,1);transition:transform .3s}
+.tag:hover{transform:rotate(-3deg) scale(1.04)}
+@keyframes stamp{0%{opacity:0;transform:translateY(-40px) rotate(-22deg) scale(1.35)}60%{opacity:1}100%{transform:rotate(-7deg)}}
+.stk{position:absolute;right:9%;top:14%;background:#F6C9DD;color:var(--navy);font:600 clamp(11px,1vw,14px) Inter,sans-serif;padding:5px 10px;border-radius:0;transform:rotate(8deg);box-shadow:0 6px 12px -6px rgba(30,40,70,.45);animation:stick .6s 3.05s both cubic-bezier(.3,1.4,.5,1)}
+@keyframes stick{0%{opacity:0;transform:translate(30px,-30px) rotate(30deg) scale(1.3)}60%{opacity:1}100%{transform:rotate(8deg)}}
+@keyframes pop{from{opacity:0;transform:scale(.4) rotate(0)}}
+@keyframes fade{from{opacity:0}}
+.clip{position:absolute;top:calc(-1 * clamp(40px,7vh,64px));width:clamp(26px,2.4vw,34px);z-index:5;filter:drop-shadow(1px 3px 2px rgba(30,40,70,.3));animation:clipin .6s 3.5s both cubic-bezier(.3,1.4,.5,1)}
+@keyframes clipin{0%{opacity:0;transform:translateY(-36px)}60%{opacity:1}}
+@media(max-width:700px){.hx{transform:none;--st:30px}.ly .tb{min-width:0;padding:0 16px;letter-spacing:.06em;font-size:11px}.tag{left:-4%;top:-42%}.fc .pf{font-size:clamp(56px,16vw,80px)}.fc .kick{margin-top:48px}.fc .yr{position:absolute;right:0;bottom:-30%}.stk{display:none}.fc .yr{position:absolute;right:0;bottom:-34%}}
+</style>
+<nav><div><a href="#indice">Proyectos</a><a href="#sobre">Sobre mí</a><a href="#contacto">Contacto</a></div></nav>
+
+<header class="hero" id="top">
+  <div class="hx">
+    <div class="ly" style="--k:0;--c:var(--cream-2,#E7F1A8);--l:3%;--r:1%"><a class="tb" href="#p1" style="--x:14%">Editorial</a></div>
+    <div class="ly" style="--k:1;--c:#364C84;--t:#E7F1A8;--l:1.5%;--r:2%"><a class="tb" href="#p4" style="--x:52%">Web</a></div>
+    <div class="ly" style="--k:2;--c:#F6C9DD;--l:2.5%;--r:0"><a class="tb" href="#p8" style="--x:24%">Videojuego</a></div>
+    <div class="ly" style="--k:3;--c:#E7F1A8;--l:.5%;--r:1.5%"><a class="tb" href="#p7" style="--x:60%">Branding</a></div>
+    <div class="ly fr" style="--k:4;--c:#95B1EE;--l:0;--r:.5%"><a class="tb" href="#sobre" style="--x:34%">Sobre mí</a><svg class="clip" style="right:24%" viewBox="0 0 30 90" fill="none" stroke="#9AA0AE" stroke-width="3.2" stroke-linecap="round"><path d="M9 62V16a6 6 0 0 1 12 0v58a10 10 0 0 1-20 0V22"/></svg>
+      <div class="fc">
+                <span class="stk">FADU · UBA</span>
+        <div class="pw"><span class="tag">Agostina’s</span><p class="pf">Portfolio</p><p class="yr">(2026)</p></div>
+        <p class="kick">Diseño gráfico</p>
+
+      </div>
+    </div>
+  </div>
+</header>
+<style>
+#sobre{color:var(--navy);padding:clamp(60px,8vw,110px) 0}
+#sobre .hi{font:400 clamp(42px,5vw,70px)/1.15 Aston,cursive;margin:0 0 36px;white-space:nowrap}
+@media(max-width:600px){#sobre .hi{white-space:normal}}
+.cv2{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,64px)}
+.cv2 .pill{display:inline-block;background:var(--navy);color:var(--cream);font:500 15px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;padding:7px 18px;border-radius:30px;margin:0 0 16px}
+.cv2 .blk{margin-bottom:36px}
+.cv2 p{margin:0 0 10px;font-size:16px;line-height:1.5}
+.cv2 mark{background:#B9CCF4;color:inherit;padding:0 4px}
+.cv2 .row2{display:grid;grid-template-columns:86px minmax(0,1fr);gap:4px 14px;font-size:16px;margin-bottom:12px}
+.cv2 .row2 em{font-style:normal;opacity:.75}
+.cv2 .ct{display:grid;grid-template-columns:22px minmax(0,1fr);gap:8px 10px;align-items:center;font-size:16px}
+.cv2 .ct svg{width:18px;height:18px}
+.cv2 .tg{margin:0 0 10px;font-size:14px;opacity:.75}
+.tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 16px;margin-bottom:22px}
+.tool{font-size:15px;display:flex;align-items:center;gap:12px}
+.tool img{width:38px;height:38px;flex:0 0 38px;border-radius:9px;box-shadow:0 4px 10px rgba(30,40,70,.16)}
+@media(max-width:860px){.cv2{grid-template-columns:1fr}}
+</style>
+<section id="sobre" class="blue sheet" style="background:var(--lime);--sb:#DFE9A2;--to:0"><span class="stab r">Sobre mí</span><div class="wrap">
+  <p class="hi rv">Sobre mí</p>
+  <div class="cv2">
+    <div class="rv">
+      <div class="blk"><span class="pill">Quién soy</span>
+        <p>Soy Agostina Belén Farias Germek, estudiante de <mark>Diseño Gráfico</mark> en la FADU, UBA. Me interesa el <mark>diseño editorial</mark>, la web, la visualización de datos y el branding audiovisual.</p>
+        <p>Disfruto armar sistemas visuales con <mark>tipografía y color</mark>, y llevar una misma idea a distintos formatos: libros, revistas, pantallas y piezas en movimiento.</p></div>
+      <div class="blk"><span class="pill">Contacto</span>
+        <div class="ct">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12a5 5 0 1 0 0-10 5 5 0 0 0 0 10zm0 2c-4 0-9 2-9 6v2h18v-2c0-4-5-6-9-6z"/></svg><span>Agostina Belén Farias Germek</span>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 5h20v14H2zM4 7v.5l8 5 8-5V7z"/></svg><span><mark>agostinagermek@gmail.com</mark></span>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg><span>Malvinas Argentinas, Buenos Aires</span>
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>11 6277-2428</span>
+        </div></div>
+    </div>
+    <div class="rv">
+      <div class="blk"><span class="pill">Educación</span>
+        <div class="row2"><em>2022<br>actualidad</em><span><b>Diseño Gráfico</b><br>FADU, Universidad de Buenos Aires</span></div></div>
+      <div class="blk"><span class="pill">Cursada</span>
+        <div class="row2"><em>2026</em><span><mark>Diseño Gráfico II</mark>. Landing page, branding audiovisual e interfaz de videojuego.</span></div>
+        <div class="row2"><em>2026</em><span><mark>Tipografía II</mark>. Esquemática interactiva sobre el proceso creativo.</span></div>
+        <div class="row2"><em>2025<br>2026</em><span>Proyectos editoriales: El poder del signo, Fuerzas invisibles, Destinos y Lo que permanece.</span></div></div>
+    </div>
+    <div class="rv">
+      <div class="blk"><span class="pill">Herramientas</span><p class="tg">Diseño</p><div class="tools"><div class="tool"><img src="img/tool_ai.png" alt="">Illustrator</div><div class="tool"><img src="img/tool_ps.png" alt="">Photoshop</div><div class="tool"><img src="img/tool_id.png" alt="">InDesign</div><div class="tool"><img src="img/tool_ae.png" alt="">After Effects</div><div class="tool"><img src="img/tool_fg.png?v=2" alt="">Figma</div><div class="tool"><img src="img/tool_canva.png" alt="">Canva</div></div><p class="tg">Inteligencia artificial</p><div class="tools"><div class="tool"><img src="img/tool_claude.png" alt="">Claude</div><div class="tool"><img src="img/tool_gpt.png" alt="">ChatGPT</div></div></div>
+    </div>
+  </div>
+</div></section>
+
+
+<style>
+.marq{overflow:hidden;background:var(--navy);color:var(--lime);padding:18px 0;white-space:nowrap}
+.marq div{display:inline-flex;gap:56px;padding-right:56px;animation:mq 34s linear infinite;font-size:clamp(30px,3.6vw,46px)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="marq" aria-hidden="true"><div class="script">
+  <span>Landing page</span><span>Typezine</span><span>Página de revista</span><span>Branding audiovisual</span><span>Colecciones</span><span>Esquemática</span><span>Video explicativo</span><span>Interfaz de videojuego</span><span>Editorial</span><span>Fotografía</span>
+  <span>Landing page</span><span>Typezine</span><span>Página de revista</span><span>Branding audiovisual</span><span>Colecciones</span><span>Esquemática</span><span>Video explicativo</span><span>Interfaz de videojuego</span><span>Editorial</span><span>Fotografía</span>
+</div></div>
+
+<style>
+#indice{background:var(--cream);color:var(--navy);padding:clamp(24px,3vw,40px) 0 clamp(50px,7vw,90px)}
+#indice .top{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}
+#indice .top p{margin:0}
+.acc{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.acc li{border-bottom:1px solid var(--line);height:clamp(30px,3.2vw,44px);overflow:hidden;transition:height .45s cubic-bezier(.2,.7,.2,1),background .3s;position:relative}
+.acc li:hover,.acc li:focus-within{height:clamp(66px,7.2vw,104px);background:var(--c)}
+#biblioteca .acc li:hover .k{color:#1f2a4a}
+.acc a,.acc button{width:100%;border:0;background:none;color:inherit;font:inherit;cursor:pointer;text-align:left;display:flex;align-items:flex-start;gap:14px;padding:4px max(5vw,18px) 0;text-decoration:none;height:100%}
+.acc .k{font:500 clamp(34px,5.6vw,84px)/1 Inter,sans-serif;letter-spacing:-.045em;text-transform:uppercase;white-space:nowrap}
+.acc .tg{flex:none;margin-top:.6em;font-size:12px;border:1px solid currentColor;border-radius:20px;padding:2px 9px;white-space:nowrap}
+.acc img{position:absolute;right:max(5vw,18px);top:50%;width:auto;height:150%;max-width:30%;object-fit:contain;transform:translateY(-50%) scale(.6) rotate(-6deg);opacity:0;transition:.45s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.acc li:hover img,.acc li:focus-within img{opacity:1;transform:translateY(-50%) scale(1) rotate(-4deg)}
+@media(max-width:600px){.acc .tg{display:none}.acc img{display:none}}
+</style>
+<section id="indice">
+  <div class="wrap"><div class="folders">
+    <a class="fd" href="#p4" style="--fc:#95B1EE;--ft:#364C84;--i:0;--o:0">
+      <span class="peeks"><img src="img/18_p4_desktop.webp" alt="" loading="lazy" class=ct><img src="vid/landing.jpg" alt="" loading="lazy"></span>
+      <span class="tab"><small>01</small>Landing page</span><span class="body"><em>HP Sprocket Select</em></span>
+    </a>
+    <a class="fd" href="#p2" style="--fc:#E7F1A8;--ft:#364C84;--i:1;--o:30">
+      <span class="peeks"><img src="books/p2_1.webp" alt="" loading="lazy"><img src="books/p2_0.webp" alt="" loading="lazy"><img src="books/p2_3.webp" alt="" loading="lazy"></span>
+      <span class="tab"><small>02</small>Typezine</span><span class="body"><em>Fuerzas invisibles</em></span>
+    </a>
+    <a class="fd" href="#p3" style="--fc:#F6C9DD;--ft:#364C84;--i:2;--o:10">
+      <span class="peeks"><img src="img/13_p3_revista.webp" alt="" loading="lazy" class=ct></span>
+      <span class="tab"><small>03</small>Página de revista</span><span class="body"><em>Destinos</em></span>
+    </a>
+    <a class="fd" href="#p7" style="--fc:#364C84;--ft:#FFFDF5;--i:3;--o:40">
+      <span class="peeks"><img src="img/clave_35.webp" alt="" loading="lazy" class=ct><img src="img/clave_61.webp" alt="" loading="lazy" class=ct></span>
+      <span class="tab"><small>04</small>Branding audiovisual</span><span class="body"><em>Clave</em></span>
+    </a>
+    <a class="fd" href="#p5" style="--fc:#95B1EE;--ft:#364C84;--i:4;--o:4">
+      <span class="peeks"><img src="books/p5_6.webp" alt="" loading="lazy"><img src="books/p5_7.webp" alt="" loading="lazy"><img src="books/p5_0.webp" alt="" loading="lazy"></span>
+      <span class="tab"><small>05</small>Colecciones</span><span class="body"><em>Lo que permanece</em></span>
+    </a>
+    <a class="fd" href="#p6" style="--fc:#E7F1A8;--ft:#364C84;--i:5;--o:34">
+      <span class="peeks"><img src="img/esq_4_5.webp" alt="" loading="lazy"><img src="img/esq_64_5.webp" alt="" loading="lazy"><img src="img/esq_109_5.webp" alt="" loading="lazy"></span>
+      <span class="tab"><small>06</small>Esquemática</span><span class="body"><em>Proceso creativo</em></span>
+    </a>
+    <a class="fd" href="#p10" style="--fc:#F6C9DD;--ft:#364C84;--i:6;--o:14">
+      <span class="peeks"><img src="img/olas_4.webp" alt="" loading="lazy"><img src="img/olas_3.webp" alt="" loading="lazy"><img src="vid/olas.jpg" alt="" loading="lazy"></span>
+      <span class="tab"><small>07</small>Video explicativo</span><span class="body"><em>Las olas de Portugal</em></span>
+    </a>
+    <a class="fd" href="#p8" style="--fc:#364C84;--ft:#FFFDF5;--i:7;--o:24">
+      <span class="peeks"><img src="img/g_ph1_0.webp" alt="" loading="lazy" class=ct><img src="img/g_ph2_1.webp" alt="" loading="lazy" class=ct><img src="img/g_ph2_2.webp" alt="" loading="lazy" class=ct></span>
+      <span class="tab"><small>08</small>Interfaz de videojuego</span><span class="body"><em>Aldea Oculta</em></span>
+    </a>
+    <a class="fd" href="#p1" style="--fc:#95B1EE;--ft:#364C84;--i:8;--o:8">
+      <span class="peeks"><img src="books/p1_1.webp" alt="" loading="lazy"><img src="books/p1_3.webp" alt="" loading="lazy"><img src="books/p1_5.webp" alt="" loading="lazy"></span>
+      <span class="tab"><small>09</small>Editorial</span><span class="body"><em>El poder del signo</em></span>
+    </a>
+    <a class="fd" href="#p9" style="--fc:#E7F1A8;--ft:#364C84;--i:9;--o:34">
+      <span class="peeks"><img src="pages/tira_f3.webp" alt="" loading="lazy"><img src="pages/tira_f4.webp" alt="" loading="lazy"><img src="pages/tira_f6.webp" alt="" loading="lazy"></span>
+      <span class="tab"><small>10</small>Fotografía</span><span class="body"><em>Lo que quedó</em></span>
+    </a>
+  </div></div>
+</section>
+
+<style>
+.ph{padding:clamp(56px,8vw,110px) 0 clamp(36px,5vw,60px)}
+.ph .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3vw,40px) clamp(24px,5vw,80px);align-items:start}
+.ph .row>div:first-child{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 26px}
+.ph .row>div:first-child h2{flex-basis:100%}
+.ph .row>div:nth-child(2){grid-column:1/-1;max-width:760px}
+.ph .row>div:nth-child(2) p{grid-row:span 2}
+@media(max-width:760px){.ph .row>div:nth-child(2){grid-template-columns:1fr}}
+.ph h2{margin:8px 0 10px;font-size:clamp(46px,5.6vw,80px)}
+.ph .name{font-size:20px;font-weight:500;color:var(--mu)}
+.ph p{margin:0 0 16px;max-width:60ch}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:6px 22px;font-size:15px;border-top:1px solid var(--line);padding-top:14px}
+.meta dt{color:var(--mu)}.meta dd{margin:0;font-weight:500}
+.work{padding:clamp(28px,4vw,56px) 0;display:grid;gap:clamp(18px,3vw,36px)}
+.work.dark{background:var(--navy)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.4vw,30px)}
+.frame{margin:0;background:none}
+.fade{}
+.work.stone{background:#E7E5E1}.work.black{background:#0D0D0D}.work.black .cap{color:rgba(255,255,255,.6)}
+.cap{font-size:14px;color:var(--mu);margin-top:8px}.dark .cap{color:rgba(255,253,245,.75)}
+.btn{display:inline-block;margin-top:6px;padding:12px 20px;border:2px solid var(--navy);border-radius:40px;text-decoration:none;font-weight:500}
+.btn:hover{background:var(--navy);color:var(--cream)}
+.gal{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.gal>figure{flex:0 0 min(84%,980px);scroll-snap-align:center;margin:0}
+.galnav{display:flex;gap:10px;justify-content:flex-end}
+.galnav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--navy);background:none;font-size:20px;cursor:pointer;color:var(--navy)}
+.vert{max-width:520px;margin:0 auto}
+.cut{margin:0;background:none!important;box-shadow:none!important;border-radius:0!important}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.6vw,20px)}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.6vw,20px)}
+.grid3 img,.grid2 img{border-radius:8px;box-shadow:0 10px 26px rgba(30,40,70,.18)}
+@media(max-width:600px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.ph .row,.two{grid-template-columns:1fr}}
+</style>
+
+<style>
+#biblioteca{background:var(--cream);color:var(--navy);padding:clamp(56px,8vw,110px) 0 clamp(50px,7vw,100px)}
+#biblioteca h2{margin:0;font-size:clamp(60px,9vw,120px)}
+#biblioteca .hint{color:var(--mu);font-size:15px}
+.folders{position:relative;margin-top:0;padding-top:24px;overflow-x:clip}
+.fd{position:relative;display:block;text-decoration:none;border:0;background:none;padding:0;cursor:pointer;text-align:left;color:var(--ft);margin-top:calc(-1 * clamp(76px,calc(4.14vw + 42px),104px));z-index:calc(1 + var(--i));transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.fd:first-child{margin-top:0}
+.fd .tab{position:relative;z-index:3;display:inline-flex;align-items:baseline;gap:12px;margin-left:calc(var(--o) * 1%);background:var(--fc);padding:24px 56px 12px 24px;border-radius:16px 16px 0 0;clip-path:polygon(0 0,86% 0,100% 100%,0 100%);font:400 clamp(28px,3vw,44px)/1.15 Aston,cursive;white-space:nowrap}
+.fd .tab small{font:400 12px Inter,sans-serif;opacity:.7}
+.fd .body{position:relative;z-index:3;display:block;height:clamp(110px,10vw,140px);background:var(--fc);border-radius:0 18px 0 0;box-shadow:0 -6px 14px -8px rgba(30,40,70,.35)}
+.fd:last-child .body{border-radius:0 18px 12px 12px}
+.fd .body em{display:block;padding:10px 24px;font-style:normal;font-size:15px;opacity:.85;margin-left:calc(var(--o) * 1%)}
+.fd .peeks{position:absolute;z-index:2;left:calc(var(--o) * 1% + 8%);top:34px;height:0;width:0}
+.fd .peeks img{position:absolute;bottom:0;left:0;width:clamp(150px,15vw,210px);aspect-ratio:4/3;height:auto;object-fit:cover;background:#fff;box-shadow:0 8px 18px rgba(0,0,0,.25);border-radius:3px;transform:translateY(90%);opacity:0;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .3s}
+.fd .peeks img.ct{object-fit:contain;background:none;box-shadow:none;filter:drop-shadow(0 8px 12px rgba(0,0,0,.25))}
+.fd .peeks img:nth-child(2){left:clamp(120px,12vw,170px)}.fd .peeks img:nth-child(3){left:clamp(240px,24vw,340px)}
+.fd:hover .peeks img,.fd:focus-visible .peeks img{opacity:1}
+.fd:hover .peeks img:nth-child(1),.fd:focus-visible .peeks img:nth-child(1){transform:translateY(0) rotate(-6deg)}
+.fd:hover .peeks img:nth-child(2),.fd:focus-visible .peeks img:nth-child(2){transform:translateY(-10%) rotate(3deg);transition-delay:.05s}
+.fd:hover .peeks img:nth-child(3),.fd:focus-visible .peeks img:nth-child(3){transform:translateY(2%) rotate(8deg);transition-delay:.1s}
+.fd:hover,.fd:focus-visible{transform:translateY(-14px)}
+.fd:hover .peeks img,.fd:focus-visible .peeks img{opacity:1}
+.fd:hover .peeks img:nth-child(1),.fd:focus-visible .peeks img:nth-child(1){transform:translateY(0) rotate(-8deg)}
+.fd:hover .peeks img:nth-child(2),.fd:focus-visible .peeks img:nth-child(2){transform:translateY(-14%) rotate(3deg);transition-delay:.05s}
+.fd:hover .peeks img:nth-child(3),.fd:focus-visible .peeks img:nth-child(3){transform:translateY(4%) rotate(9deg);transition-delay:.1s}
+@media(max-width:700px){.fd{margin-top:-62px}.fd:first-child{margin-top:0}.fd .body{height:96px}.fd .tab{margin-left:calc(var(--o) * .2%);font-size:22px;padding:18px 34px 8px 16px;max-width:calc(100% - 4px)}.fd .body em{margin-left:0}.fd .peeks{display:none}}
+.fd:focus-visible{outline:3px solid var(--navy);outline-offset:4px}
+.book-modal{position:fixed;inset:0;z-index:50;background:rgba(30,40,70,.96);display:none;place-items:center;padding:60px 4vw 90px}
+.book-modal.on{display:grid}
+.bk{position:relative;width:min(1100px,92vw);perspective:2200px;transition:transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.bk.closed{transform:translateX(-25%)}
+.bk .under,.bk .flat{display:block;width:100%;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.bk .under{clip-path:inset(0 0 0 50%)}
+.bk.open .under{clip-path:inset(0 0 0 0)}
+.cover{position:absolute;top:0;right:0;width:50%;height:100%;transform-style:preserve-3d;transform-origin:left center;transition:transform 1.2s cubic-bezier(.4,.1,.2,1)}
+.bk.opening .cover{transform:rotateY(-180deg)}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.cover .back{transform:rotateY(180deg);object-fit:cover;object-position:left}
+.bk .flat{display:none}
+.bk.ready .flat{display:block;animation:fadein .4s both}.bk.ready .under,.bk.ready .cover{display:none}
+@keyframes fadein{from{opacity:.4}}
+.bm-bar{position:fixed;left:0;right:0;bottom:22px;display:flex;justify-content:center;align-items:center;gap:16px;color:#fff;font-size:15px}
+.bm-bar button,.bm-x{width:46px;height:46px;border-radius:50%;border:1.5px solid #fff;background:none;color:#fff;font-size:20px;cursor:pointer}
+.bm-x{position:fixed;top:18px;right:18px}
+.bm-title{position:fixed;top:24px;left:4vw;font-size:15px;color:#ccd}
+
+</style>
+
+<div class="book-modal" id="bm" role="dialog" aria-modal="true" aria-label="Libro abierto">
+  <span class="bm-title" id="bmt"></span>
+  <button class="bm-x" id="bmx" aria-label="Cerrar">✕</button>
+  <div class="bk" id="bk"><img class="under" id="bku" alt=""><div class="cover"><img class="front" id="bkf" alt=""><img class="back" id="bkb" alt=""></div><img class="flat" id="bkflat" alt=""></div>
+  <div class="bm-bar"><button id="bmp" aria-label="Página anterior">←</button><span id="bmn"></span><button id="bmnx" aria-label="Página siguiente">→</button></div>
+</div>
+
+<!-- 01 -->
+<section id="p4" class="ph blue sheet" style="background:#95B1EE;--sb:#90ABE6;"><span class="stab">Landing page</span><div class="wrap row">
+  <div class="rv"><h2 class="script glow">Landing page</h2><div class="name">HP Sprocket Select</div></div>
+  <div class="rv"><p>Un sitio web para presentar la HP Sprocket Select, una impresora portátil que imprime fotos desde el celular. La página muestra el producto, cómo funciona, qué trae la caja y cómo convertir los recuerdos del celular en fotos impresas para guardar y regalar.</p>
+  <a class="btn" href="https://agostinagermek.github.io/agostinafariasgermek/">Ver el sitio ↗</a></div>
+</div></section>
+<div class="work"><div class="wrap" style="display:grid;gap:clamp(18px,3vw,36px)">
+  <figure class="cut rv"><video data-auto muted loop playsinline preload="none" poster="vid/landing.jpg"><source src="vid/landing.mp4" type="video/mp4"></video></figure>
+  <figure class="cut rv"><img loading="lazy" src="img/16_p4_mobile.webp" alt="Versión mobile en tres celulares"></figure>
+</div></div>
+
+<!-- 02 -->
+<section id="p2" class="ph blue sheet" style="background:#E7F1A8;--sb:#DFE9A2;"><span class="stab r">Typezine</span><div class="wrap row">
+  <div class="rv"><h2 class="script glow">Typezine</h2><div class="name">Fuerzas invisibles</div></div>
+  <div class="rv"><p>Una publicación que recorre las fuerzas que mueven el mundo sin que las veamos: la gravedad, la energía, el electromagnetismo y el movimiento. Esta edición cruza ciencia y cultura: la física se explica a través del cine de ciencia ficción.</p></div>
+</div></section>
+<div class="work"><div class="wrap" style="max-width:1000px"><figure class="cut rv"><img loading="lazy" src="img/t_p2_abierto.webp" alt="Doble página en verde flúo"></figure></div></div>
+<style>
+.pv{position:fixed;inset:0;z-index:70;background:rgba(255,253,245,.9);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--navy);display:none;grid-template-rows:auto 1fr auto;padding:18px 0 20px}
+.pv.on{display:grid}
+.pv .hd{display:flex;justify-content:space-between;align-items:center;padding:0 clamp(16px,4vw,48px)}
+.pv .hd b{font-weight:500;font-size:15px}
+.pv .x{border:0;background:none;color:inherit;font:400 30px/1 Inter,sans-serif;cursor:pointer;padding:4px 8px}
+.pv .st{position:relative;display:flex;align-items:center;justify-content:center;padding:14px clamp(64px,8vw,110px);min-height:0}
+.pv .st img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;filter:drop-shadow(0 16px 30px rgba(30,40,70,.25));animation:pvin .35s ease}
+@keyframes pvin{from{opacity:0;transform:translateX(var(--dx,0px))}}
+.pv .ar{position:absolute;top:50%;transform:translateY(-50%);width:54px;height:54px;border-radius:50%;border:1.5px solid var(--navy);background:var(--cream);color:var(--navy);font:400 24px/1 Inter,sans-serif;cursor:pointer;transition:background .2s,color .2s}
+.pv .ar:hover{background:var(--navy);color:var(--cream)}
+.pv .ar:disabled{opacity:.25;cursor:default;background:var(--cream);color:var(--navy)}
+.pv .pr{left:clamp(8px,2vw,30px)}.pv .nx{right:clamp(8px,2vw,30px)}
+.pv .ct{text-align:center;font-size:14px;letter-spacing:.08em}
+@media(max-width:600px){.pv .st{padding:10px 8px 70px}.pv .ar{top:auto;bottom:6px;transform:none;width:46px;height:46px}.pv .pr{left:calc(50% - 60px)}.pv .nx{right:calc(50% - 60px)}}
+.pages{display:flex;flex-wrap:wrap;gap:clamp(12px,1.8vw,22px);justify-content:center}
+.pg{border:0;padding:0;background:none;cursor:zoom-in;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.pg img{height:clamp(120px,13vw,170px);width:auto;box-shadow:0 8px 20px rgba(30,40,70,.18)}
+.pg:hover,.pg:focus-visible{transform:translateY(-6px)}
+.pg:focus-visible{outline:3px solid var(--navy);outline-offset:4px}
+</style>
+<div class="work"><div class="wrap"><p class="cap rv" style="text-align:center;margin:0 0 20px">Todas las páginas · tocá una para verla en grande</p><div class="pages rv" data-title="Fuerzas invisibles"><button class="pg" data-src="pages/p2_01.webp"><img loading="lazy" src="pages/p2_01_t.webp" alt="Página 1"></button><button class="pg" data-src="pages/p2_02.webp"><img loading="lazy" src="pages/p2_02_t.webp" alt="Página 2"></button><button class="pg" data-src="pages/p2_03.webp"><img loading="lazy" src="pages/p2_03_t.webp" alt="Página 3"></button><button class="pg" data-src="pages/p2_04.webp"><img loading="lazy" src="pages/p2_04_t.webp" alt="Página 4"></button><button class="pg" data-src="pages/p2_05.webp"><img loading="lazy" src="pages/p2_05_t.webp" alt="Página 5"></button><button class="pg" data-src="pages/p2_06.webp"><img loading="lazy" src="pages/p2_06_t.webp" alt="Página 6"></button><button class="pg" data-src="pages/p2_07.webp"><img loading="lazy" src="pages/p2_07_t.webp" alt="Página 7"></button><button class="pg" data-src="pages/p2_08.webp"><img loading="lazy" src="pages/p2_08_t.webp" alt="Página 8"></button><button class="pg" data-src="pages/p2_09.webp"><img loading="lazy" src="pages/p2_09_t.webp" alt="Página 9"></button><button class="pg" data-src="pages/p2_10.webp"><img loading="lazy" src="pages/p2_10_t.webp" alt="Página 10"></button><button class="pg" data-src="pages/p2_11.webp"><img loading="lazy" src="pages/p2_11_t.webp" alt="Página 11"></button><button class="pg" data-src="pages/p2_12.webp"><img loading="lazy" src="pages/p2_12_t.webp" alt="Página 12"></button><button class="pg" data-src="pages/p2_13.webp"><img loading="lazy" src="pages/p2_13_t.webp" alt="Página 13"></button></div></div></div>
+
+<!-- 03 -->
+<section id="p3" class="ph blue sheet" style="background:#F6C9DD;--sb:#EDC2D5;"><span class="stab">Página de revista</span><div class="wrap row">
+  <div class="rv"><h2 class="script glow">Página de revista</h2><div class="name">Destinos</div></div>
+  <div class="rv"><p>Una nota de viaje sobre Tomorrowland, el festival de música electrónica de Bélgica: su historia, sus escenarios y la experiencia de quienes cruzan el mundo cada año para vivirlo.</p></div>
+</div></section>
+<div class="work"><div class="wrap"><figure class="cut rv"><img loading="lazy" src="img/13_p3_revista.webp" alt="Revista Destinos abierta"></figure></div></div>
+
+<!-- 04 -->
+<section id="p7" class="ph blue sheet dk" style="background:#364C84;--sb:#34497F;--st:#FFFDF5"><span class="stab r">Branding audiovisual</span><div class="wrap row">
+  <div class="rv"><h2 class="script glow">Branding audiovisual</h2><div class="name">Clave</div></div>
+  <div class="rv"><p>La identidad de Clave, un canal de streaming de noticias con tres programas en vivo, Primer Café, Letra Chica y Cuestión de Estado, que acompañan la actualidad de la mañana a la noche.</p></div>
+</div></section>
+<div class="work" style="background:#fff"><div class="wrap" style="display:grid;gap:clamp(18px,3vw,36px)">
+  <figure class="frame rv"><video style="border-radius:8px" data-auto muted loop playsinline preload="none" poster="vid/clave.jpg"><source src="vid/clave.mp4" type="video/mp4"></video></figure>
+  <div class="two" style="align-items:start"><figure class="frame rv"><img loading="lazy" src="img/33_p7_canal.webp" style="border-radius:8px" alt="Canal de YouTube de Clave"></figure><div class="grid2 rv"><img loading="lazy" src="img/clave_35.webp" alt="Gráfica de Clave"><img loading="lazy" src="img/clave_59.webp" alt="Gráfica de Clave"><img loading="lazy" src="img/clave_61.webp" alt="Gráfica de Clave"><img loading="lazy" src="img/clave_83.webp" alt="Gráfica de Clave"><img loading="lazy" src="img/clave_147.webp" alt="Gráfica de Clave"><img loading="lazy" src="img/clave_185.webp" alt="Gráfica de Clave"></div></div>
+</div></div>
+
+<!-- 05 -->
+<style>
+.colh{position:relative;min-height:100svh;background:var(--cream);color:var(--navy);display:grid;place-items:center;overflow:hidden;padding:120px 5vw}
+.colh .fl{position:absolute;border:0;padding:0;background:none;cursor:pointer;transform:translateY(var(--y,0px)) rotate(var(--r));will-change:transform;z-index:3;transition:filter .3s}
+.colh .fl img{display:block;width:100%;height:auto;box-shadow:0 12px 26px rgba(30,40,70,.22);border-radius:2px;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.colh .fl span{position:absolute;left:50%;bottom:-30px;transform:translateX(-50%);white-space:nowrap;font-size:12px;color:var(--navy);background:var(--lime);padding:3px 10px;border-radius:20px;opacity:0;transition:opacity .25s}
+.colh .fl:hover img,.colh .fl:focus-visible img{transform:scale(1.07)}
+.colh .fl:hover span,.colh .fl:focus-visible span{opacity:1}
+.colh .fl:focus-visible{outline:3px solid var(--navy);outline-offset:6px}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(255,253,245,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);color:var(--navy);display:none;flex-direction:column;padding:22px 0 16px}
+.lb.on{display:flex}
+.lb h3{margin:0 5vw 8px;font:400 clamp(24px,2.4vw,32px)/1 Aston,cursive;color:var(--navy)}
+.lb .strip{flex:1;display:flex;gap:28px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 5vw;align-items:center}
+.lb .strip>*{flex:0 0 auto;max-height:100%;max-width:94vw;height:auto;scroll-snap-align:center;border-radius:6px;object-fit:contain}
+.lb .strip img,.lb .strip video{max-height:calc(100svh - 150px);width:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.35))}
+.lb .x{position:absolute;top:14px;right:18px;z-index:2}
+.lb.one .nav{visibility:hidden}
+.lb.one .strip{justify-content:center}
+.lb .strip video.vv{max-height:calc(100svh - 150px);mix-blend-mode:multiply;filter:none}
+.lb .nav{display:flex;justify-content:center;gap:12px;margin-top:8px}
+.lb button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--navy);background:none;color:var(--navy);font-size:20px;cursor:pointer}
+.colh .hint{position:absolute;left:50%;bottom:34px;transform:translateX(-50%);font-size:13px;color:var(--mu);z-index:2}
+.colh .ph{position:relative;z-index:4;pointer-events:none;text-align:center;max-width:1000px}
+.colh .ph q{display:block;quotes:none;font:400 clamp(44px,7vw,108px)/1.02 Aston,cursive}
+.colh .ph small{display:block;margin-top:26px;font-size:13px;letter-spacing:.02em;color:var(--mu)}
+.colq{background:var(--navy);color:var(--cream);padding:clamp(70px,10vw,140px) 0 clamp(50px,7vw,90px)}
+.colq .row{display:grid;grid-template-columns:80px minmax(0,1fr);gap:clamp(16px,3vw,40px)}
+.colq .mark{font:400 120px/0.8 Georgia,serif;color:var(--navy)}
+.colq h2{margin:0 0 6px;font-size:clamp(48px,6vw,84px);color:var(--navy)}
+.colq .name{font-size:20px;font-weight:500;opacity:.75;margin-bottom:34px}
+.colq .txt{max-width:720px;font-size:17px;opacity:.9}
+.colq .n{font-size:14px;opacity:.6}
+@media(max-width:600px){.colq .row{grid-template-columns:1fr}.colq .mark{font-size:80px}}
+</style>
+<section id="p5" class="colq blue sheet" style="background:#95B1EE;color:var(--navy);--sb:#90ABE6"><span class="stab">Colecciones</span><div class="wrap row">
+  <div class="mark rv">“</div>
+  <div class="rv"><h2 class="script">Colecciones</h2><div class="name">Lo que permanece</div><p class="txt">Un trabajo sobre la ausencia: lo que queda cuando alguien ya no está. Parte de la muerte para pensar cómo se conecta con el arte, y cómo, a lo largo de la historia, las personas buscaron formas de recordar a quienes perdieron, desde los ritos funerarios y las obras que la representan hasta las cartas, las flores y los objetos que guardamos.</p></div>
+</div></section>
+<section class="colh">
+    <button class="fl" data-g="pub" style="left:3%;top:6%;width:clamp(70px,20vw,280px);--r:-5deg" data-sp="-0.25"><img src="img/pz_publicacion.webp" alt="Publicación" loading="lazy"><span>Publicación</span></button>
+    <button class="fl" data-g="cartas" style="left:28%;top:3%;width:clamp(70px,7vw,98px);--r:4deg" data-sp="0.2"><img src="img/pz_carta.webp" alt="Cartas" loading="lazy"><span>Cartas</span></button>
+    <button class="fl" data-g="desp" style="left:55%;top:6%;width:clamp(70px,26vw,364px);--r:3deg" data-sp="-0.15"><img src="img/pz_desplegable.webp" alt="Desplegable" loading="lazy"><span>Desplegable</span></button>
+    <button class="fl" data-g="afiche" style="left:70%;top:73%;width:clamp(90px,24vw,336px);--r:-4deg" data-sp="0.3"><img src="img/pz_afiche.webp?v=2" alt="Afiche A1" loading="lazy"><span>Afiche A1</span></button>
+    <button class="fl" data-g="piezas" style="left:89%;top:4%;width:clamp(70px,7vw,98px);--r:6deg" data-sp="-0.2"><img src="img/pz_pieza.webp" alt="Piezas" loading="lazy"><span>Piezas</span></button>
+    <button class="fl" data-g="cartas" style="left:90%;top:40%;width:clamp(70px,6vw,84px);--r:-6deg" data-sp="-0.3"><img src="img/pz_dorso.webp" alt="Cartas · dorso" loading="lazy"><span>Cartas · dorso</span></button>
+    <button class="fl" data-g="piezas" style="left:7%;top:50%;width:clamp(70px,11vw,160px);--r:-4deg" data-sp="0.15"><img src="img/pz_pieza3.webp" alt="Piezas" loading="lazy"><span>Piezas</span></button>
+    <button class="fl" data-g="pub" style="left:34%;top:79%;width:clamp(70px,24vw,336px);--r:2deg" data-sp="0.25"><img src="img/pz_publicacion2.webp" alt="Publicación" loading="lazy"><span>Publicación</span></button>
+  <div class="ph"><q class="rv">La memoria no detiene el tiempo, pero resiste al olvido.</q></div>
+  <span class="hint">Tocá una pieza para verla</span>
+</section>
+<div class="work"><div class="wrap"><p class="cap rv" style="text-align:center;margin:0 0 10px">Publicación · tocá para ver todas las páginas</p><div class="two" style="align-items:center"><button class="pubmk cut rv" aria-label="Ver la publicación completa"><img loading="lazy" src="img/t_p5_libro1.webp" alt="Publicación Lo que permanece abierta"></button><button class="pubmk cut rv" aria-label="Ver la publicación completa"><img loading="lazy" src="img/t_p5_libro2.webp" alt="Interiores de Lo que permanece"></button></div></div></div>
+<style>.pubmk{border:0;padding:0;background:none;cursor:zoom-in;transition:transform .35s cubic-bezier(.2,.7,.2,1)}.pubmk img{display:block;width:100%;height:auto;filter:drop-shadow(0 16px 20px rgba(30,40,70,.22))}.pubmk:hover{transform:translateY(-6px)}</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Pieza de la colección">
+  <button class="x" id="lbx" aria-label="Cerrar">✕</button>
+  <h3 id="lbt"></h3>
+  <div class="strip" id="lbs"></div>
+  <div class="nav"><button id="lbp" aria-label="Anterior">←</button><button id="lbn" aria-label="Siguiente">→</button></div>
+</div>
+
+<!-- 06 -->
+<section id="p6" class="ph blue sheet" style="background:#E7F1A8;--sb:#DFE9A2;"><span class="stab r">Esquemática</span><div class="wrap row">
+  <div class="rv"><h2 class="script glow">Esquemática</h2><div class="name">Proceso creativo</div></div>
+  <div class="rv"><p>A partir del <b>proceso creativo</b>, analizo y visualizo cómo trabajan los estudiantes de diseño: cómo surgen sus ideas, qué deciden primero, cómo reaccionan ante el error y cómo cambian su ánimo y sus horas de sueño a lo largo de un proyecto. El objetivo principal de esta esquemática es <b>hacer visible lo que no se ve</b> detrás de cada trabajo terminado.</p>
+  <a class="btn" href="https://www.figma.com/proto/PXFSEGlfDfp1hSwM5IlQNn/esquematica?page-id=0%3A1&node-id=365-12035&starting-point-node-id=365%3A12035&scaling=min-zoom">Ver el prototipo ↗</a></div>
+</div></section>
+<div class="work"><div class="wrap" style="display:grid;gap:clamp(18px,3vw,36px)">
+  <figure class="cut rv"><video data-auto muted loop playsinline preload="none" poster="vid/esquematica.jpg"><source src="vid/esquematica.mp4" type="video/mp4"></video></figure>
+</div></div>
+<div class="film rv" aria-label="Pantallas del prototipo"><div class="film-in"><button class="fs" data-i="0"><img loading="lazy" src="img/esq_1_5.webp" alt="Pantalla 1 del prototipo"></button><button class="fs" data-i="1"><img loading="lazy" src="img/esq_4_5.webp" alt="Pantalla 2 del prototipo"></button><button class="fs" data-i="2"><img loading="lazy" src="img/esq_19_5.webp" alt="Pantalla 3 del prototipo"></button><button class="fs" data-i="3"><img loading="lazy" src="img/esq_28_5.webp" alt="Pantalla 4 del prototipo"></button><button class="fs" data-i="4"><img loading="lazy" src="img/esq_34_5.webp" alt="Pantalla 5 del prototipo"></button><button class="fs" data-i="5"><img loading="lazy" src="img/esq_40_5.webp" alt="Pantalla 6 del prototipo"></button><button class="fs" data-i="6"><img loading="lazy" src="img/esq_43_5.webp" alt="Pantalla 7 del prototipo"></button><button class="fs" data-i="7"><img loading="lazy" src="img/esq_64_5.webp" alt="Pantalla 8 del prototipo"></button><button class="fs" data-i="8"><img loading="lazy" src="img/esq_79_5.webp" alt="Pantalla 9 del prototipo"></button><button class="fs" data-i="9"><img loading="lazy" src="img/esq_82_5.webp" alt="Pantalla 10 del prototipo"></button><button class="fs" data-i="10"><img loading="lazy" src="img/esq_109_5.webp" alt="Pantalla 11 del prototipo"></button><button class="fs" data-i="11"><img loading="lazy" src="img/esq_112_5.webp" alt="Pantalla 12 del prototipo"></button><button class="fs" data-i="12"><img loading="lazy" src="img/esq_130_5.webp" alt="Pantalla 13 del prototipo"></button><button class="fs" data-i="13"><img loading="lazy" src="img/esq_133_5.webp" alt="Pantalla 14 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="0"><img loading="lazy" src="img/esq_1_5.webp" alt="Pantalla 1 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="1"><img loading="lazy" src="img/esq_4_5.webp" alt="Pantalla 2 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="2"><img loading="lazy" src="img/esq_19_5.webp" alt="Pantalla 3 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="3"><img loading="lazy" src="img/esq_28_5.webp" alt="Pantalla 4 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="4"><img loading="lazy" src="img/esq_34_5.webp" alt="Pantalla 5 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="5"><img loading="lazy" src="img/esq_40_5.webp" alt="Pantalla 6 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="6"><img loading="lazy" src="img/esq_43_5.webp" alt="Pantalla 7 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="7"><img loading="lazy" src="img/esq_64_5.webp" alt="Pantalla 8 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="8"><img loading="lazy" src="img/esq_79_5.webp" alt="Pantalla 9 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="9"><img loading="lazy" src="img/esq_82_5.webp" alt="Pantalla 10 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="10"><img loading="lazy" src="img/esq_109_5.webp" alt="Pantalla 11 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="11"><img loading="lazy" src="img/esq_112_5.webp" alt="Pantalla 12 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="12"><img loading="lazy" src="img/esq_130_5.webp" alt="Pantalla 13 del prototipo"></button><button class="fs" aria-hidden="true" tabindex="-1" data-i="13"><img loading="lazy" src="img/esq_133_5.webp" alt="Pantalla 14 del prototipo"></button></div></div>
+<p class="cap rv" style="text-align:center;margin:14px 0 0;padding-bottom:clamp(50px,7vw,90px)">Pantallas del prototipo · tocá una para verla en grande</p>
+<div><div>
+</div></div>
+
+<!-- 07 -->
+<section id="p10" class="ph blue sheet" style="background:#F6C9DD;--sb:#EDC2D5;"><span class="stab">Video explicativo</span><div class="wrap row">
+  <div class="rv"><h2 class="script glow">Video explicativo</h2><div class="name">Las olas de Portugal</div></div>
+  <div class="rv"><p>Un video que explica por qué en <b>Nazaré</b>, Portugal, se forman algunas de las olas más grandes del mundo: cómo actúan el viento, la energía y el relieve del fondo del mar, y cuánto más altas son que una ola de playa o de surf. Además del video completo, una versión corta y vertical para redes.</p></div>
+</div></section>
+<div class="work"><div class="wrap">
+  <div class="olas rv">
+    <figure class="ol-main"><video controls playsinline preload="none" poster="vid/olas.jpg"><source src="vid/olas.mp4" type="video/mp4"></video><figcaption class="cap">Video completo · con sonido</figcaption></figure>
+    <figure class="ol-reel"><div class="phone"><video data-auto muted loop playsinline preload="none" poster="vid/olas_reel.jpg"><source src="vid/olas_reel.mp4" type="video/mp4"></video><img src="img/phone_frame.png" alt="" aria-hidden="true"></div><figcaption class="cap">Versión para redes</figcaption></figure>
+  </div>
+</div></div>
+<style>
+.olas{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(18px,3vw,40px);align-items:end}
+.olas figure{margin:0}
+.ol-main video{display:block;width:100%;border-radius:12px;box-shadow:0 20px 44px rgba(30,40,70,.22);background:#000}
+.phone{position:relative;height:clamp(320px,36vw,500px);aspect-ratio:318/636;filter:drop-shadow(0 20px 30px rgba(30,40,70,.25))}.phone video{position:absolute;left:6.3%;top:2.5%;width:87.7%;height:95.1%;object-fit:cover;border-radius:11%/5.5%;background:#000}.phone img{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.olas .cap{margin-top:10px}
+.ol-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.5vw,18px);margin-top:clamp(24px,4vw,50px)}
+.ol-grid img{display:block;width:100%;border-radius:8px;box-shadow:0 10px 24px rgba(30,40,70,.16)}
+@media(max-width:760px){.olas{grid-template-columns:1fr;justify-items:center}.ol-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<!-- 08 -->
+<section id="p8" class="ph blue sheet dk" style="background:#364C84;--sb:#34497F;--st:#FFFDF5"><span class="stab r">Interfaz de videojuego</span><div class="wrap row">
+  <div class="rv"><h2 class="script glow">Interfaz de videojuego</h2><div class="name">Aldea Oculta</div></div>
+  <div class="rv"><p>Aldea Oculta es un juego de fantasía para celular, ambientado en una aldea escondida, donde un rey, un hada, un mago y un duende avanzan nivel por nivel, superando desafíos para descubrir los secretos de la aldea.</p></div>
+</div></section>
+<style>
+.film{overflow:hidden;padding:30px 0 34px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.film-in{display:flex;gap:clamp(16px,2vw,28px);width:max-content;animation:film 70s linear infinite}
+.film:hover .film-in{animation-play-state:paused}
+@keyframes film{to{transform:translateX(-50%)}}
+.fs{border:0;padding:0;background:none;cursor:zoom-in;flex:0 0 auto;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.fs img{display:block;height:clamp(150px,17vw,240px);width:auto;border-radius:8px;box-shadow:0 14px 30px rgba(30,40,70,.2)}
+.fs:nth-child(odd){transform:rotate(-2deg) translateY(6px)}.fs:nth-child(even){transform:rotate(1.6deg) translateY(-6px)}
+.fs:hover,.fs:focus-visible{transform:rotate(0) translateY(-10px) scale(1.08);z-index:2;position:relative}
+@media (prefers-reduced-motion:reduce){.film{overflow-x:auto}.film-in{animation:none}}
+</style>
+<style>.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,30px);align-items:center}@media(max-width:760px){.three{grid-template-columns:1fr}}</style>
+<div class="work"><div class="wrap"><p class="cap rv" style="text-align:center;margin:0 0 18px">Tocá para ver todas las pantallas y los personajes</p>
+<div class="two" style="align-items:start;max-width:820px;margin:0 auto">
+  <button class="gmk frame rv" data-i="0" aria-label="Ver pantallas y personajes"><video style="border-radius:14px;display:block;width:100%" data-auto muted loop playsinline preload="none" poster="vid/juego.jpg"><source src="vid/juego.mp4" type="video/mp4"></video></button>
+  <button class="gmk cut rv" data-i="2" aria-label="Ver pantallas y personajes"><img loading="lazy" src="img/g_pantallas2.webp" alt="Selección de niveles, pantalla de juego y pantalla de victoria"></button>
+</div></div></div>
+<style>.gmk{border:0;padding:0;background:none;cursor:zoom-in;transition:transform .35s cubic-bezier(.2,.7,.2,1)}.gmk img{display:block;width:100%;height:auto}.gmk:hover{transform:translateY(-8px)}</style>
+
+
+
+<style>
+#contacto{padding:clamp(70px,9vw,120px) 0 clamp(50px,6vw,80px);overflow:hidden}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ribs{position:relative;height:clamp(170px,19vw,260px);margin:0 -2vw}
+.rib{position:absolute;left:-5%;right:-5%;white-space:nowrap;overflow-x:clip;overflow-y:visible;box-shadow:0 14px 30px rgba(0,0,0,.25)}
+.rib-in{display:inline-flex;align-items:center;width:max-content;animation:rib 40s linear infinite}
+.rib.back{top:12%;background:var(--lime);color:var(--navy);transform:rotate(3deg);padding:12px 0}
+.rib.back .rib-in{animation-direction:reverse;animation-duration:55s}
+.rib.back span{font:600 clamp(16px,1.8vw,24px) Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:0 22px}
+.rib.back i{font-style:normal;font-size:clamp(14px,1.4vw,20px)}
+.rib.front{top:12%;background:none;box-shadow:none;color:var(--lime);transform:none;padding:4px 0 10px}
+.rib.front .g{font:400 clamp(70px,9vw,130px)/1.15 Aston,cursive;padding:0 .25em}
+.rib.front em{color:var(--navy);font:600 clamp(13px,1.3vw,18px) Inter,sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.06em;padding:.5em .8em;margin:0 .6em;box-shadow:0 6px 12px -6px rgba(30,40,70,.5)}
+.rib.front .t1{background:#F6C9DD;transform:rotate(-7deg)}.rib.front .t2{background:var(--lime);transform:rotate(5deg)}.rib.front .t3{background:var(--sky);transform:rotate(-4deg)}
+@keyframes rib{to{transform:translateX(-50%)}}
+.fin{display:grid;grid-template-columns:1.5fr 1.2fr 1fr 1fr;gap:24px;align-items:start;margin-top:clamp(20px,3vw,40px);padding-top:10px}
+.fin-k{margin:0;white-space:nowrap;font:400 clamp(30px,3vw,46px)/1 Aston,cursive;color:var(--lime)}
+.fin-c{display:flex;flex-direction:column;gap:6px;font-size:15px}
+.fin-c b{font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;opacity:.7}
+.fin a{color:var(--cream);text-decoration:none}.fin a:hover{text-decoration:underline}
+.fin-up{grid-column:1/-1;justify-self:end;font-size:14px;opacity:.8}
+@media(max-width:760px){.fin{grid-template-columns:1fr 1fr}.fin-k{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){.rib-in{animation:none}}
+#contacto h2{font-size:clamp(76px,11vw,150px);margin:0 0 30px}
+.contact{display:inline-grid;grid-template-columns:auto auto;gap:6px 26px;text-align:left}
+footer{background:var(--navy);color:rgba(255,253,245,.72);font-size:14px;padding:18px max(5vw,18px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid rgba(255,253,245,.2)}
+</style>
+<!-- 09 -->
+<section id="p1" class="ph blue sheet" style="background:#95B1EE;--sb:#90ABE6;"><span class="stab">Editorial</span><div class="wrap row">
+  <div class="rv"><h2 class="script glow">Editorial</h2><div class="name">El poder del signo</div></div>
+  <div class="rv"><p>Un libro sobre el signo de exclamación: de dónde viene, cómo pasó de la escritura antigua a la literatura, la historieta y los mensajes de hoy, y por qué un solo signo puede cargar sorpresa, grito o silencio.</p></div>
+</div></section>
+<div class="work"><div class="wrap" style="display:grid;gap:clamp(18px,3vw,36px)">
+  <figure class="cut rv"><video data-auto muted loop playsinline preload="none" poster="vid/editorial.jpg"><source src="vid/editorial.mp4" type="video/mp4"></video></figure>
+  <div class="two" style="align-items:center"><figure class="cut rv"><img loading="lazy" src="img/t_p1_tapas.webp" alt="Tapa y contratapa de El poder del signo"></figure><figure class="cut rv"><img loading="lazy" src="img/t_p1_abierto.webp" alt="Libro abierto en la portadilla"></figure></div>
+</div></div>
+<div class="work"><div class="wrap"><p class="cap rv" style="text-align:center;margin:0 0 20px">Todas las páginas · tocá una para verla en grande</p><div class="pages rv" data-title="El poder del signo"><button class="pg" data-src="pages/p1_01.webp"><img loading="lazy" src="pages/p1_01_t.webp" alt="Página 1"></button><button class="pg" data-src="pages/p1_02.webp"><img loading="lazy" src="pages/p1_02_t.webp" alt="Página 2"></button><button class="pg" data-src="pages/p1_03.webp"><img loading="lazy" src="pages/p1_03_t.webp" alt="Página 3"></button><button class="pg" data-src="pages/p1_04.webp"><img loading="lazy" src="pages/p1_04_t.webp" alt="Página 4"></button><button class="pg" data-src="pages/p1_05.webp"><img loading="lazy" src="pages/p1_05_t.webp" alt="Página 5"></button><button class="pg" data-src="pages/p1_06.webp"><img loading="lazy" src="pages/p1_06_t.webp" alt="Página 6"></button><button class="pg" data-src="pages/p1_07.webp"><img loading="lazy" src="pages/p1_07_t.webp" alt="Página 7"></button><button class="pg" data-src="pages/p1_08.webp"><img loading="lazy" src="pages/p1_08_t.webp" alt="Página 8"></button><button class="pg" data-src="pages/p1_09.webp"><img loading="lazy" src="pages/p1_09_t.webp" alt="Página 9"></button><button class="pg" data-src="pages/p1_10.webp"><img loading="lazy" src="pages/p1_10_t.webp" alt="Página 10"></button><button class="pg" data-src="pages/p1_11.webp"><img loading="lazy" src="pages/p1_11_t.webp" alt="Página 11"></button><button class="pg" data-src="pages/p1_12.webp"><img loading="lazy" src="pages/p1_12_t.webp" alt="Página 12"></button><button class="pg" data-src="pages/p1_13.webp"><img loading="lazy" src="pages/p1_13_t.webp" alt="Página 13"></button><button class="pg" data-src="pages/p1_14.webp"><img loading="lazy" src="pages/p1_14_t.webp" alt="Página 14"></button><button class="pg" data-src="pages/p1_15.webp"><img loading="lazy" src="pages/p1_15_t.webp" alt="Página 15"></button><button class="pg" data-src="pages/p1_16.webp"><img loading="lazy" src="pages/p1_16_t.webp" alt="Página 16"></button><button class="pg" data-src="pages/p1_17.webp"><img loading="lazy" src="pages/p1_17_t.webp" alt="Página 17"></button><button class="pg" data-src="pages/p1_18.webp"><img loading="lazy" src="pages/p1_18_t.webp" alt="Página 18"></button><button class="pg" data-src="pages/p1_19.webp"><img loading="lazy" src="pages/p1_19_t.webp" alt="Página 19"></button><button class="pg" data-src="pages/p1_20.webp"><img loading="lazy" src="pages/p1_20_t.webp" alt="Página 20"></button><button class="pg" data-src="pages/p1_21.webp"><img loading="lazy" src="pages/p1_21_t.webp" alt="Página 21"></button><button class="pg" data-src="pages/p1_22.webp"><img loading="lazy" src="pages/p1_22_t.webp" alt="Página 22"></button><button class="pg" data-src="pages/p1_23.webp"><img loading="lazy" src="pages/p1_23_t.webp" alt="Página 23"></button></div></div></div>
+
+<!-- 10 -->
+<section id="p9" class="ph blue sheet" style="background:#E7F1A8;--sb:#DFE9A2;"><span class="stab r">Fotografía</span><div class="wrap row">
+  <div class="rv"><h2 class="script glow">Fotografía</h2><div class="name">Lo que quedó</div></div>
+  <div class="rv"><p>Una tira fotográfica sobre lo que queda cuando algo se rompe: una silla sola en la calle, una taza dada vuelta, zapatillas abandonadas, una taza hecha pedazos. Objetos cotidianos que hablan de una <b>ausencia</b>. En el dorso, un texto la acompaña: <i>“Y aunque no se vea, queda. Y aunque no se diga, marca.”</i></p></div>
+</div></section>
+<style>
+.tiras{display:flex;justify-content:center;align-items:flex-start;gap:clamp(30px,6vw,90px);padding:clamp(20px,3vw,40px) 0}
+.tira{border:0;padding:0;background:none;position:relative;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.tira img{display:block;height:min(150vh,1500px);width:auto;box-shadow:0 24px 50px rgba(30,40,70,.28)}
+.tira.f{transform:rotate(-2deg);cursor:zoom-in}.tira.d{transform:rotate(2.5deg) translateY(60px)}
+.tira.f:hover{transform:rotate(0) translateY(-8px)}
+.tira figcaption,.tira .cap{position:absolute;left:0;right:0;bottom:-34px;text-align:center}
+@media(max-width:700px){.tira img{height:110vh}.tiras{gap:16px}}
+</style>
+<div class="work"><div class="wrap"><p class="cap rv" style="text-align:center;margin:0 0 24px">Frente y dorso · tocá el frente para ver cada foto</p>
+  <div class="tiras rv"><button class="tira f" aria-label="Ver las fotos de la tira"><img loading="lazy" src="img/tira_f.webp" alt="Frente de la tira fotográfica Lo que quedó"><span class="cap">Frente</span></button><figure class="tira d" style="margin:0"><img loading="lazy" src="img/tira_d.webp" alt="Dorso de la tira con el texto y la palabra Cicatriz"><figcaption class="cap">Dorso</figcaption></figure></div>
+</div></div>
+
+<section id="contacto" class="blue sheet dk" style="background:var(--navy);color:var(--cream);--sb:#34497F;--st:#FFFDF5;"><span class="stab">Contacto</span>
+  <div class="ribs" aria-hidden="true">
+    <div class="rib front"><div class="rib-in"><span class="g">Gracias</span><em class="t1">Diseño gráfico</em><span class="g">Gracias</span><em class="t2">FADU · UBA</em><span class="g">Gracias</span><em class="t3">(2026)</em><span class="g">Gracias</span><em class="t1">Diseño gráfico</em><span class="g">Gracias</span><em class="t2">FADU · UBA</em><span class="g">Gracias</span><em class="t3">(2026)</em><span class="g">Gracias</span><em class="t1">Diseño gráfico</em><span class="g">Gracias</span><em class="t2">FADU · UBA</em><span class="g">Gracias</span><em class="t3">(2026)</em></div></div>
+  </div>
+  <h2 class="sr">Gracias</h2>
+  <div class="wrap fin rv">
+    <p class="fin-k">¿Charlamos?</p>
+    <div class="fin-c"><b>Email</b><a href="mailto:agostinagermek@gmail.com">agostinagermek@gmail.com</a></div>
+    <div class="fin-c"><b>Teléfono</b><a href="tel:+541162772428">11 6277-2428</a></div>
+    <div class="fin-c"><b>Portfolio</b><span>Diseño Gráfico · FADU, UBA</span></div>
+  </div>
+</section>
+<div class="pv" id="pv" role="dialog" aria-modal="true" aria-label="Páginas"><div class="hd"><b id="pvt"></b><button class="x" id="pvx" aria-label="Cerrar">×</button></div><div class="st"><button class="ar pr" id="pvp" aria-label="Página anterior">←</button><img id="pvi" alt=""><video id="pvv" muted loop playsinline style="display:none;max-width:100%;max-height:100%;border-radius:14px;filter:drop-shadow(0 16px 30px rgba(30,40,70,.25))"></video><button class="ar nx" id="pvn" aria-label="Página siguiente">→</button></div><div class="ct" id="pvc"></div></div>
+<footer><span>Agostina Belén Farias Germek — Portfolio 2026</span><span>Diseño Gráfico · FADU, UBA</span></footer>
+
+<script>
+(function(){
+  try{history.scrollRestoration='manual'}catch(e){}
+  var KEY='ag-pos2';
+  // links internos: van a la sección sin dejar #… en la dirección
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;
+    var id=a.getAttribute('href').slice(1),t=id&&document.getElementById(id);if(!t)return;
+    e.preventDefault();
+    var pos=function(){return t.getBoundingClientRect().top+window.scrollY};
+    window.scrollTo({top:pos(),behavior:'smooth'});
+    var n=0,last=-1,iv=setInterval(function(){
+      n++;var y=pos();
+      if(Math.abs(window.scrollY-last)<2&&Math.abs(window.scrollY-y)>3){window.scrollTo({top:y,behavior:'smooth'})}
+      last=window.scrollY;
+      if(n>30||(Math.abs(window.scrollY-y)<=3&&n>4))clearInterval(iv);
+    },150);
+    ['wheel','touchstart','keydown'].forEach(function(ev){window.addEventListener(ev,function(){clearInterval(iv)},{once:true,passive:true})});
+  });
+  function blocks(){return Array.prototype.slice.call(document.querySelectorAll('header.hero, section[id], section.colh, div.work, footer'))}
+  function save(){
+    try{
+      if(document.hidden||!window.innerHeight)return;
+      var list=blocks(),idx=-1,off=0;
+      for(var i=0;i<list.length;i++){var r=list[i].getBoundingClientRect();if(r.height>0&&r.top<=1&&r.bottom>1){idx=i;off=-r.top;break}}
+      if(window.scrollY<5)idx=-1;
+      sessionStorage.setItem(KEY,JSON.stringify({i:idx,o:off}));
+    }catch(e){}
+  }
+  var tm;window.addEventListener('scroll',function(){clearTimeout(tm);tm=setTimeout(save,120)},{passive:true});
+    if(location.hash){try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+  var touched=false;['wheel','touchstart','keydown','mousedown','click'].forEach(function(ev){window.addEventListener(ev,function(){touched=true},{passive:true,capture:true})});
+  var d=null;try{d=JSON.parse(sessionStorage.getItem(KEY)||'null')}catch(e){}
+  function go(){
+    if(touched)return;
+    if(!d||d.i<0){if(window.scrollY)window.scrollTo({top:0,behavior:'instant'});return}
+    var el=blocks()[d.i];if(el)window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY+d.o,behavior:'instant'});
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+  window.addEventListener('load',go);setTimeout(go,400);setTimeout(go,1200);
+})();
+</script>
+<script>
+{
+  const io = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }, { threshold: .12 });
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+  const vo = new IntersectionObserver(es => {
+    for (const e of es) {
+      const v = e.target;
+      if (e.isIntersecting) { if (v.preload === 'none') { v.preload = 'auto'; v.load(); } v.play().catch(() => {}); }
+      else v.pause();
+    }
+  }, { threshold: .25 });
+  document.querySelectorAll('video[data-auto]').forEach(v => vo.observe(v));
+
+
+  document.querySelectorAll('.galnav button').forEach(b => b.addEventListener('click', () => {
+    const g = document.getElementById(b.dataset.g);
+    g.scrollBy({ left: g.clientWidth * .8 * Number(b.dataset.d), behavior: 'smooth' });
+  }));
+
+
+  const col = document.querySelector('.colh');
+  if (col) {
+    const fls = [...col.querySelectorAll('.fl')];
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const tick = () => {
+      const r = col.getBoundingClientRect(), vh = innerHeight;
+      const p = Math.min(Math.max((vh - r.top) / (vh + r.height), 0), 1);
+      if (!reduce) fls.forEach(f => f.style.setProperty('--y', ((p - .5) * 420 * Number(f.dataset.sp)) + 'px'));
+    };
+    addEventListener('scroll', tick, { passive: true }); addEventListener('resize', tick); tick();
+    const G = {
+      pub: { t: 'Publicación', i: ['img/t_p5_libro1.webp'] },
+      cartas: { t: 'Cartas', i: ['img/t_p5_cartas.webp'], v: 'vid/carta_crema.mp4' },
+      desp: { t: 'Desplegable', i: ['img/t_p5_desplegable.webp'] },
+      afiche: { t: 'Afiche', i: ['img/afiche_full.webp'] },
+      piezas: { t: 'Piezas', i: ['img/t_p5_piezas.webp'] }
+    };
+    const lb = document.getElementById('lb'), lbs = document.getElementById('lbs');
+    const open = k => {
+      const g = G[k]; document.getElementById('lbt').textContent = g.t; lbs.innerHTML = '';
+      (g.i || []).forEach(src => { const im = document.createElement('img'); im.src = src; im.alt = g.t; lbs.appendChild(im); });
+      if (g.v) { const v = document.createElement('video'); v.src = g.v; v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true; v.className = 'vv'; lbs.appendChild(v); v.play().catch(() => {}); }
+      lb.classList.toggle('one', lbs.children.length < 2);
+      lb.classList.add('on'); document.body.style.overflow = 'hidden'; lbs.scrollLeft = 0;
+    };
+    const close = () => { lb.classList.remove('on'); document.body.style.overflow = ''; lbs.innerHTML = ''; };
+    const PUB = Array.from({ length: 8 }, (_, k) => 'pages/p5_0' + (k + 1) + '.webp');
+    document.querySelectorAll('.pubmk').forEach((m, i) => m.addEventListener('click', () => window.openPages && window.openPages('Lo que permanece', PUB, i ? 2 : 0)));
+    fls.forEach(f => f.addEventListener('click', () => { if (f.dataset.g === 'pub' && window.openPages) window.openPages('Lo que permanece', PUB, 0); else open(f.dataset.g); }));
+    document.getElementById('lbx').addEventListener('click', close);
+    lb.addEventListener('click', e => { if (e.target === lb || e.target === lbs) close(); });
+    const step = d => lbs.scrollBy({ left: lbs.clientWidth * .8 * d, behavior: 'smooth' });
+    document.getElementById('lbp').addEventListener('click', () => step(-1));
+    document.getElementById('lbn').addEventListener('click', () => step(1));
+    document.addEventListener('keydown', e => { if (!lb.classList.contains('on')) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+  }
+
+  (() => {
+    const pv = document.getElementById('pv'), img = document.getElementById('pvi');
+    let list = [], cur = 0;
+    const show = (i, d) => {
+      cur = Math.max(0, Math.min(list.length - 1, i));
+      img.style.setProperty('--dx', (d || 0) * 40 + 'px');
+      img.style.animation = 'none'; img.offsetWidth; img.style.animation = '';
+      const vv = document.getElementById('pvv');
+      if (/\.mp4$/.test(list[cur])) { img.style.display = 'none'; vv.style.display = ''; if (vv.getAttribute('src') !== list[cur]) vv.src = list[cur]; vv.play().catch(() => {}); }
+      else { vv.pause(); vv.style.display = 'none'; img.style.display = ''; img.src = list[cur]; }
+      document.getElementById('pvc').textContent = (cur + 1) + ' / ' + list.length;
+      document.getElementById('pvp').disabled = cur === 0;
+      document.getElementById('pvn').disabled = cur === list.length - 1;
+      [list[cur + 1], list[cur - 1]].forEach(u => { if (u && !/\.mp4$/.test(u)) { const p = new Image(); p.src = u; } });
+    };
+    const close = () => { pv.classList.remove('on'); document.body.style.overflow = ''; const vv = document.getElementById('pvv'); vv.pause(); };
+    window.openPages = (title, srcs, i) => { list = srcs; document.getElementById('pvt').textContent = title; pv.classList.add('on'); document.body.style.overflow = 'hidden'; show(i || 0, 0); };
+    document.querySelectorAll('.pages').forEach(box => {
+      const btns = [...box.querySelectorAll('.pg')];
+      btns.forEach((b, idx) => b.addEventListener('click', () => {
+        list = btns.map(x => x.dataset.src);
+        document.getElementById('pvt').textContent = box.dataset.title;
+        pv.classList.add('on'); document.body.style.overflow = 'hidden'; show(idx, 0);
+      }));
+    });
+    const fsb = [...document.querySelectorAll('.fs')];
+    const fsl = [...new Set(fsb.map(b => b.querySelector('img').getAttribute('src')))];
+    fsb.forEach(b => b.addEventListener('click', () => { list = fsl; document.getElementById('pvt').textContent = 'Esquemática · Proceso creativo'; pv.classList.add('on'); document.body.style.overflow = 'hidden'; show(Number(b.dataset.i), 0); }));
+    document.querySelectorAll('.gmk').forEach(b => b.addEventListener('click', () => { list = ['vid/juego.mp4', 'img/g_pantallas1.webp', 'img/g_pantallas2.webp', 'img/g_personajes.webp', 'img/g_poses.webp']; document.getElementById('pvt').textContent = 'Aldea Oculta · Interfaz de videojuego'; pv.classList.add('on'); document.body.style.overflow = 'hidden'; show(Number(b.dataset.i), 0); }));
+    document.querySelectorAll('.tira.f').forEach(b => b.addEventListener('click', () => { list = [1,2,3,4,5,6].map(n => 'pages/tira_f' + n + '.webp'); document.getElementById('pvt').textContent = 'Lo que quedó · Fotografía'; pv.classList.add('on'); document.body.style.overflow = 'hidden'; show(0, 0); }));
+    document.getElementById('pvp').addEventListener('click', () => show(cur - 1, -1));
+    document.getElementById('pvn').addEventListener('click', () => show(cur + 1, 1));
+    document.getElementById('pvx').addEventListener('click', close);
+    pv.addEventListener('click', e => { if (e.target === pv || e.target.classList.contains('st')) close(); });
+    document.addEventListener('keydown', e => { if (!pv.classList.contains('on')) return; if (e.key === 'Escape') close(); if (e.key === 'ArrowRight') show(cur + 1, 1); if (e.key === 'ArrowLeft') show(cur - 1, -1); });
+    let sx = null; pv.addEventListener('touchstart', e => { sx = e.touches[0].clientX }, { passive: true });
+    pv.addEventListener('touchend', e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) show(cur + (dx < 0 ? 1 : -1), dx < 0 ? 1 : -1); sx = null; });
+  })();
+  const BOOKS = {
+    p1: { t: 'El poder del signo', r: 1.333, n: 7, cover: 'books/p1_cover.webp' },
+    p2: { t: 'Fuerzas invisibles', r: 1.41, n: 5, cover: 'books/p2_cover.webp' },
+    p5: { t: 'Lo que permanece', r: 2.84, n: 8, cover: 'books/p5_cover.webp' },
+    p3: { t: 'Destinos', r: 1.43, n: 1, cover: 'books/p3_cover.webp' }
+  };
+  const bm = document.getElementById('bm'), bk = document.getElementById('bk');
+  const flat = document.getElementById('bkflat'), cnt = document.getElementById('bmn');
+  let cur = null, page = 0, timers = [];
+  const src = (k, i) => `books/${k}_${i}.webp`;
+  const showPage = () => { flat.src = src(cur, page); cnt.textContent = `${page + 1} / ${BOOKS[cur].n}`; flat.style.animation = 'none'; flat.offsetWidth; flat.style.animation = ''; };
+  function openBook(k) {
+    cur = k; page = 0; timers.forEach(clearTimeout); timers = [];
+    const b = BOOKS[k];
+    document.getElementById('bmt').textContent = b.t;
+    document.getElementById('bku').src = src(k, 0);
+    document.getElementById('bkb').src = src(k, 0);
+    document.getElementById('bkf').src = b.cover;
+    flat.src = src(k, 0); cnt.textContent = `1 / ${b.n}`;
+    bk.style.width = `min(1100px, 92vw, calc((100svh - 190px) * ${b.r}))`;
+    bk.className = 'bk closed';
+    bm.classList.add('on'); document.body.style.overflow = 'hidden';
+    const back = document.getElementById('bkb');
+    back.style.objectPosition = 'left'; back.style.clipPath = '';
+    if (k === 'p3') { bk.className = 'bk ready'; return; }
+    timers.push(setTimeout(() => bk.className = 'bk opening', 450));
+    timers.push(setTimeout(() => bk.className = 'bk opening open', 1650));
+    timers.push(setTimeout(() => bk.className = 'bk ready', 1750));
+  }
+  function closeBook() { bm.classList.remove('on'); document.body.style.overflow = ''; timers.forEach(clearTimeout); }
+  document.querySelectorAll('button[data-book]').forEach(s => s.addEventListener('click', () => openBook(s.dataset.book)));
+  document.getElementById('bmx').addEventListener('click', closeBook);
+  bm.addEventListener('click', e => { if (e.target === bm) closeBook(); });
+  const step = d => { if (!cur) return; const n = BOOKS[cur].n; page = (page + d + n) % n; bk.className = 'bk ready'; showPage(); };
+  document.getElementById('bmp').addEventListener('click', () => step(-1));
+  document.getElementById('bmnx').addEventListener('click', () => step(1));
+  document.addEventListener('keydown', e => { if (!bm.classList.contains('on')) return; if (e.key === 'Escape') closeBook(); if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+  document.addEventListener('keydown', ev => {
+    if (bm.classList.contains('on')) return;
+    const g = document.getElementById('g5'); if (!g) return; const r = g.getBoundingClientRect();
+    if (r.top < innerHeight && r.bottom > 0 && (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft')) g.scrollBy({ left: g.clientWidth * .8 * (ev.key === 'ArrowRight' ? 1 : -1), behavior: 'smooth' });
+  });
+}
+</script>
+</body>
+</html>
